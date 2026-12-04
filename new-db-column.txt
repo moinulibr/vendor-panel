@@ -9,6 +9,7 @@ firebase
     
  - to do -
     - notification implementation and check   
+    - sale edit with sale full functional check
     
     
     
